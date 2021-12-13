@@ -17,5 +17,5 @@ To all the remote management I used the following comand:
 # AD
 To install AD remote controls I sued the following commands:
 * Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
-* Install-ADDSForest -DomainName final.local
+* Install-ADDSForest -DomainName hasan.local
 * and then I restart the Machine
