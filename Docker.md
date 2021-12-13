@@ -4,19 +4,19 @@ Ubuntu cloud server
 # Network
 * For a static IP, I edited the /elc/netplan/CONFIGFILENAME.yaml
 * I added the following lines to the file:
-  network:
-    ethernets:
-        ens160:
-            dhcp4: no
-            addresses: 
-            - 172.16.1.15/24
-            gateway4: 172.16.1.2
-            nameservers:
-                addresses: 
-                - 172.16.1.12
-                search:
-                - hasan.local
-    version: 2
+ 1.  network:
+ 1.      ethernets:
+ 1.          ens160:
+ 1.              dhcp4: no
+ 1.              addresses: 
+ 1.             - 172.16.1.15/24
+ 1.             gateway4: 172.16.1.2
+ 1.              nameservers:
+ 1.                  addresses: 
+ 1.                  - 172.16.1.12
+ 1.                  search:
+ 1.                  - hasan.local
+ 1.     version: 2
 
 * After Idone from configured, I used the command "sudo netplan apply".
 
