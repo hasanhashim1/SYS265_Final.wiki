@@ -1,4 +1,4 @@
-LAN: 172.16.1.15
+LAN: 172.16.1.5
 Ubuntu cloud server
 
 # Network
